@@ -75,8 +75,14 @@ I build products end to end — architecture, backend, frontend, infrastructure,
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yahyo7&show_icons=true&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yahyo7&layout=compact&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
+    <img height="180" src="./profile-summary-card-output/github/3-stats.svg" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <img height="180" src="./profile-summary-card-output/github/1-repos-per-language.svg" />
+  </picture>
 </p>
 
 ---
